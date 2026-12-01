@@ -1,7 +1,7 @@
 <div align="center">
 <h1>Olá Eu sou a Belatrix</h1>
 </div>
-<h3>Email: beatrizsilvadeoliveira822@gmail.com</h3>
+
 <div>
   
  <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
