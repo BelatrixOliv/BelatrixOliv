@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Olá Eu sou a Belatrix</h1>
-
+<h3>Email: beatrizsilvadeoliveira822@gmail.com</h3>
 </div>
 
 <div>
