@@ -1,7 +1,8 @@
 <div align="center">
-<h1>Olá Eu sou a Beatriz</h1>
-  <p>Sou uma estudante de T.I</p>
+<h1>Olá, eu sou a Beatriz</h1>
+  Sou uma estudante de T.I do IFC campus camboriú, tenho o objetivo de melhorar cada vez mais na área da programção para futuramente seguir na área
 </div>
+
 
 
 <div>
