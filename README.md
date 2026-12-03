@@ -1,5 +1,5 @@
 <div align="center">
-<h1>Olá Eu sou a Beatrzi</h1>
+<h1>Olá Eu sou a Beatriz</h1>
 </div>
 
 <div>
