@@ -1,6 +1,8 @@
 <div align="center">
 <h1>Olá Eu sou a Beatriz</h1>
+  <p>Sou uma estudante de T.I</p>
 </div>
+
 
 <div>
   
