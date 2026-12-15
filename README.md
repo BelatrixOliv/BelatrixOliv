@@ -31,3 +31,7 @@
 </table>
 
 </div>
+<br>
+<h3>📊Estatísticas</h3>
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true)
+
