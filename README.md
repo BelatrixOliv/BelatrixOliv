@@ -29,9 +29,13 @@
     </td>
   </tr>
 </table>
-
+  <a href="https://github.com/BelatrixOliv/github-readme-stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BelatrixOliv&theme=radical&custom_title=Minhas%20Linguagens" alt="Top Languages">
+</a>
 </div>
 <br>
 <h3>📊Estatísticas</h3>
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true)
-
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=BelatrixOliv&show_icons=true&theme=radical&custom_title=Estatísticas" alt="GitHub Stats">
+  
+</div>
