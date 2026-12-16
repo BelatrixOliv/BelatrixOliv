@@ -11,7 +11,7 @@
 <div align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=BelatrixOliv&show_icons=true&theme=radical&custom_title=Estatísticas" alt="GitHub Stats">
   <a href="https://github.com/BelatrixOliv/github-readme-stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BelatrixOliv&theme=radical&custom_title=Minhas%20Linguagens" alt="Top Languages">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BelatrixOliv&theme=radical&langs_count=10&layout=compact&cache_seconds=86400">
 </a>
 </div>
 <br>
